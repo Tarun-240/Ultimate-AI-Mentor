@@ -18,7 +18,7 @@ When stuck on a LeetCode problem, the only options are: give up and read the sol
 ### 1. Plan Phase 💡
 Focuses on clarifying the problem and planning your approach. Get structured, progressive hints, complexity expectations, or ask to explain the question in simple terms without revealing the answer.
 
-![Plan Tab](assets/plan_tab.png)
+<img src="assets/plan_tab.png" width="380" alt="Plan Tab">
 
 * **Test my Approach**: Write or speak your proposed solution and get feedback on correctness.
 * **Hint 1, 2, 3**: Progressive, step-by-step hints (subtle approach -> data structure helper -> full solution outline).
@@ -31,7 +31,7 @@ Focuses on clarifying the problem and planning your approach. Get structured, pr
 ### 2. Debug Phase 🔍
 Helpful when your code is failing test cases or you want to verify edge cases.
 
-![Debug Tab](assets/debug_tab.png)
+<img src="assets/debug_tab.png" width="380" alt="Debug Tab">
 
 * **Predict Edge Cases**: Generate exactly 3 edge cases tailored to your code.
 * **Visual Dry-Run**: Walk through execution steps for custom test cases.
@@ -42,7 +42,7 @@ Helpful when your code is failing test cases or you want to verify edge cases.
 ### 3. Review Phase 📈
 Refines and reviews your working solution.
 
-![Review Tab](assets/review_tab.png)
+<img src="assets/review_tab.png" width="380" alt="Review Tab">
 
 * **Suggest Optimizations**: Up to 2 meaningful algorithmic or clean-code improvements.
 * **Real-World System Design**: Learn how this algorithm relates to production systems (e.g., Redis, load balancers).
